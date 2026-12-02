@@ -8,7 +8,7 @@ class HomeScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: Colours.wholebackground,
-      body: Center(child: Text('Home Screen', style: TextStyle(fontSize: 55))),
+      body: Column(children: []),
     );
   }
 }
