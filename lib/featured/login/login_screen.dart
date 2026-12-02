@@ -1,8 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:terrun/core/route/navigation.dart';
 
 import 'package:terrun/core/theme/color.dart';
 import 'package:terrun/core/theme/image_string.dart';
-import 'package:terrun/featured/home/home_screen.dart';
+// import 'package:terrun/featured/home/home_screen.dart';
 import 'package:terrun/featured/signup/signup_screen.dart';
 
 class LoginScreen extends StatefulWidget {
@@ -104,7 +105,7 @@ class _LoginScreenState extends State<LoginScreen> {
 
       // Navigate to HomeScreen after successful login.
       Navigator.of(context).pushAndRemoveUntil(
-        MaterialPageRoute(builder: (_) => const HomeScreen()),
+        MaterialPageRoute(builder: (_) => const BottomNavigation()),
         (route) => false,
       );
     } catch (e) {
