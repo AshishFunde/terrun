@@ -5,6 +5,7 @@ import 'package:lucide_icons_flutter/lucide_icons.dart';
 import 'package:terrun/core/route/navigation/controller/bottom_navigation_controller.dart';
 import 'package:terrun/core/theme/color.dart';
 import 'package:terrun/featured/home/home_screen.dart';
+import 'package:terrun/featured/profile/profile_screen.dart';
 import 'package:terrun/featured/run/runscreen.dart';
 
 class BottomNavigation extends ConsumerWidget {
@@ -15,7 +16,7 @@ class BottomNavigation extends ConsumerWidget {
     Center(child: Text('Explore Screen')),
     Runscreen(),
     Center(child: Text('Leaderboard Screen')),
-    Center(child: Text('Profile Screen')),
+    ProfileScreen(),
   ];
 
   @override
